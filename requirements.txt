@@ -1,0 +1,8 @@
+playwright
+pillow
+numpy
+opencv-python
+python-dotenv
+customtkinter
+pyinstaller
+requests
